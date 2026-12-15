@@ -1,0 +1,22 @@
+
+# Dataset folders
+data/
+dataset/
+datasets/
+
+# Dataset files
+*.csv
+*.xlsx
+*.xls
+*.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env
